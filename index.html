@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3ef">
+  <meta name="description" content="Un recorrido por nuestra historia de amor.">
+  <title>Nuestra historia | Galería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow">NUESTRA HISTORIA</p>
+      <h1>Todo comenzó<br><em>con un encuentro.</em></h1>
+      <p class="hero-copy">Pequeños momentos, grandes recuerdos y una historia que hoy queremos compartir contigo.</p>
+      <a class="primary-button" href="#recuerdos">Ver nuestros recuerdos <span>↓</span></a>
+    </div>
+    <div class="hero-note">Joel <span>♥</span> &amp; [Nombre]</div>
+  </header>
+
+  <main>
+    <section class="intro" id="recuerdos">
+      <p class="eyebrow">UN CAMINO JUNTOS</p>
+      <h2>De aquel primer día<br>a nuestro para siempre.</h2>
+      <p>Gracias por ser parte de este capítulo tan especial. Aquí reunimos algunos instantes de nuestra historia.</p>
+    </section>
+
+    <nav class="tabs" aria-label="Tipo de recuerdo">
+      <button class="tab active" data-filter="fotos">Fotografías</button>
+      <button class="tab" data-filter="videos">Videos</button>
+      <button class="tab" data-filter="todos">Todo</button>
+    </nav>
+
+    <section class="gallery-wrap">
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state">Pronto compartiremos aquí nuestros recuerdos. ❤️</p>
+    </section>
+
+    <section class="closing">
+      <div class="heart">♡</div>
+      <p class="eyebrow">GRACIAS POR ACOMPAÑARNOS</p>
+      <h2>Lo más bonito<br>es compartirlo.</h2>
+      <p>Con cariño,</p>
+      <div class="signature">Joel &amp; [Nombre]</div>
+      <span class="wedding-date">26 · 12 · 2026</span>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño para compartir nuestros recuerdos.</footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-lightbox" aria-label="Cerrar">×</button>
+    <button class="lightbox-prev" aria-label="Anterior">‹</button>
+    <div class="lightbox-content" id="lightbox-content"></div>
+    <button class="lightbox-next" aria-label="Siguiente">›</button>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+GALERÍA DE NUESTRA HISTORIA — INSTRUCCIONES
+
+1. Abre esta carpeta en Visual Studio Code.
+2. Para cambiar los nombres que aparecen en la página:
+   - Abre index.html.
+   - Busca "Joel & [Nombre]" y reemplaza [Nombre] por el nombre que corresponda.
+3. Para poner la foto principal:
+   - Copia una foto a la carpeta fotos.
+   - Ponle el nombre portada.jpg (o cambia la ruta en styles.css).
+4. Para agregar fotos y videos:
+   - Copia las fotos dentro de la carpeta fotos.
+   - Copia los videos MP4 dentro de la carpeta videos.
+   - Abre script.js y agrega cada archivo en el arreglo "recuerdos".
+   Ejemplos:
+   { tipo: "foto", archivo: "fotos/primer-encuentro.jpg", texto: "Cuando todo comenzó" },
+   { tipo: "video", archivo: "videos/nuestro-viaje.mp4", texto: "Un viaje para recordar" }
+5. Guarda los cambios y abre index.html en el navegador para probar.
+
+IMPORTANTE PARA COMPARTIR CON EL QR:
+La página debe estar publicada en internet (por ejemplo, GitHub Pages) para que los invitados puedan verla desde sus celulares. El QR se crea con el enlace público definitivo, no con el archivo local de tu computadora.
+Los videos grandes pueden tardar en cargar. Conviene comprimirlos y usar MP4.
